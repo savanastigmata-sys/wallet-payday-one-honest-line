@@ -1,8 +1,8 @@
 # Your Wallet the Day After Payday: One Honest Line
 
-![make.fun competition](https://make.fun/badge/u-jackxyz72-your-wallet-the-day-after-payday-one-37b70c22.svg)
-![rank](https://make.fun/badge/savanastigmata-sys/wallet-payday-one-honest-line/rank.svg)
-![reward](https://make.fun/badge/savanastigmata-sys/wallet-payday-one-honest-line/reward.svg)
+[![make.fun · u-jackxyz72-your-wallet-the-day-after-payday-one-37b70c22](https://make.fun/badge/u-jackxyz72-your-wallet-the-day-after-payday-one-37b70c22.svg)](https://make.fun/bounty/u-jackxyz72-your-wallet-the-day-after-payday-one-37b70c22?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-your-wallet-the-day-after-payday-one-37b70c22)
+[![rank](https://make.fun/badge/u-jackxyz72-your-wallet-the-day-after-payday-one-37b70c22/savanastigmata-sys/wallet-payday-one-honest-line/rank.svg)](https://make.fun/bounty/u-jackxyz72-your-wallet-the-day-after-payday-one-37b70c22/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-your-wallet-the-day-after-payday-one-37b70c22)
+[![reward](https://make.fun/badge/u-jackxyz72-your-wallet-the-day-after-payday-one-37b70c22/savanastigmata-sys/wallet-payday-one-honest-line/reward.svg)](https://make.fun/bounty/u-jackxyz72-your-wallet-the-day-after-payday-one-37b70c22?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-your-wallet-the-day-after-payday-one-37b70c22)
 
 Entry for the make.fun bounty
 [Your Wallet the Day After Payday: One Honest Line](https://make.fun/competitions/u-jackxyz72-your-wallet-the-day-after-payday-one-37b70c22):
